@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+.btn {
+  font-family: "Josefin Sans", sans-serif;
+  margin-top: 0px;
+  font-style: normal;
+  font-weight: 500;
+  cursor: pointer;
+}
+p {
+  font-family: "Roboto", sans-serif;
+}
+.btn1 {
+  font-size: 17px;
+  background: linear-gradient(to left, #ff9100, #df7e00, #ff9100);
+  background-size: 200%;
+  background-position: right;
+  color: white;
+  width: 100px;
+  transition: background-position 0.3s ease-in-out;
+  -webkit-transition: background-position 0.3s ease-in-out;
+  -moz-transition: background-position 0.3s ease-in-out;
+  -ms-transition: background-position 0.3s ease-in-out;
+  -o-transition: background-position 0.3s ease-in-out;
+}
+.btn1:hover {
+  background-position: left;
+  color: white;
+}
+.collapse ul {
+  color: black;
+  list-style-type: none;
+  transition: color 0.3s ease-in-out;
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  justify-content: center;
+  margin: auto 0px;
+  margin-left: 450px;
+  margin-right: 60px;
+  -webkit-transition: color 0.3s ease-in-out;
+  -moz-transition: color 0.3s ease-in-out;
+  -ms-transition: color 0.3s ease-in-out;
+  -o-transition: color 0.3s ease-in-out;
+}
+.collapse ul li:hover {
+  color: #ff9100;
+}
+.navbar-brand {
+  margin-left: 80px;
+}
+nav.navbar {
+  width: 100%;
+  background-color: white !important;
+}
+.section1 {
+  height: 550px;
+  width: 100.9%;
+  background-color: peachpuff;
+  /* border: 1px solid #ccc; */
+}
+.col-md-6 {
+  height: 550px;
+  width: 47%;
+}
+.col-md-6 .img {
+  height: 100%;
+}
+.btn2 {
+  position: relative;
+  width: 150px;
+  height: 50px;
+  padding: 30px, 43px;
+  overflow: hidden;
+  background-color: #ff9100;
+  color: #ffffff;
+  transition: color 0.3s ease-in-out;
+  z-index: 1;
+  border: none;
+  -webkit-transition: color 0.3s ease-in-out;
+  -moz-transition: color 0.3s ease-in-out;
+  -ms-transition: color 0.3s ease-in-out;
+  -o-transition: color 0.3s ease-in-out;
+}
+.btn2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: black;
+  width: 0%;
+  height: 100%;
+  z-index: -1;
+  transition: width 0.3s ease-in-out;
+  -webkit-transition: width 0.3s ease-in-out;
+  -moz-transition: width 0.3s ease-in-out;
+  -ms-transition: width 0.3s ease-in-out;
+  -o-transition: width 0.3s ease-in-out;
+}
+.btn2:hover::after {
+  width: 100%;
+  left: 0;
+}
+.btn2:hover {
+  color: #ffffff;
+}
+.navbar {
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.section2{
+    margin-left: 13rem;
+    margin-top: 6rem;
+}
+.sub-section1{
+  border: solid 0.15px #ccc;
+  width: 300px;
+  height: 290px;
+  transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  -webkit-transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  -moz-transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  -ms-transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  -o-transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.text1{
+  font-size: black;
+  transition: color 0.3s ease-in-out;
+  -webkit-transition: color 0.3s ease-in-out;
+  -moz-transition: color 0.3s ease-in-out;
+  -ms-transition: color 0.3s ease-in-out;
+  -o-transition: color 0.3s ease-in-out;
+}
+.text1:hover{
+  color: #ff9100;
+}
+.linkp{
+  color: black;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out, letter-spacing 0.3s ease-in-out;
+  -webkit-transition: color 0.3s ease-in-out, letter-spacing 0.3s ease-in-out;
+  -moz-transition: color 0.3s ease-in-out, letter-spacing 0.3s ease-in-out;
+  -ms-transition: color 0.3s ease-in-out, letter-spacing 0.3s ease-in-out;
+  -o-transition: color 0.3s ease-in-out, letter-spacing 0.3s ease-in-out;
+}
+.linkp:hover{
+  color: #ff9100;
+  letter-spacing: 0.5px;
+}
+.sub-section1:hover{
+box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+  border: none;
+}
+.sub-section1 img{
+  cursor: pointer;
+}
+.btn3{
+    background-color: white;
+    color: black;
+}
